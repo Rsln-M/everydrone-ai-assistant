@@ -49,7 +49,7 @@ const allSplits = await splitter.splitDocuments(allDocs);
 // Step 4: Store the the splits as vectors
 // Embeddings model
 const embeddings = new OpenAIEmbeddings({
-  model: "text-embedding-3-large"
+  model: "text-embedding-3-small"
 });
 
 // Initialization

@@ -32,7 +32,7 @@ const llm = new ChatOpenAI({
 });
 
 const embeddings = new OpenAIEmbeddings({
-  model: "text-embedding-3-large"
+  model: "text-embedding-3-small"
 });
 
 const vectorStore = await PGVectorStore.initialize(embeddings, config);
